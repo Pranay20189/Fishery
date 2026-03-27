@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlueOcean Fishery | Fresh Catch Daily</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">BlueOcean 🐟</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Our Fish</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>Fresh From the Net to Your Table</h1>
+            <p>Sustainably sourced, premium quality seafood delivered daily.</p>
+            <button onclick="scrollToProducts()">Browse Catch</button>
+        </div>
+    </header>
+
+    <section id="products" class="products">
+        <h2>Today's Fresh Selection</h2>
+        <div class="product-grid">
+            <div class="card">
+                <div class="fish-img">🐟</div>
+                <h3>Atlantic Salmon</h3>
+                <p>Rich in Omega-3 and freshly caught this morning.</p>
+                <span class="price">$12.99/lb</span>
+            </div>
+            <div class="card">
+                <div class="fish-img">🐠</div>
+                <h3>Red Snapper</h3>
+                <p>Perfect for grilling with a firm, sweet flavor.</p>
+                <span class="price">$15.50/lb</span>
+            </div>
+            <div class="card">
+                <div class="fish-img">🦐</div>
+                <h3>Tiger Prawns</h3>
+                <p>Jumbo sized, perfect for your next seafood pasta.</p>
+                <span class="price">$18.00/lb</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Order Now</h2>
+        <form id="orderForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <select id="fishType">
+                <option value="salmon">Salmon</option>
+                <option value="snapper">Snapper</option>
+                <option value="prawns">Prawns</option>
+            </select>
+            <button type="submit">Submit Inquiry</button>
+        </form>
+        <div id="formFeedback"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
